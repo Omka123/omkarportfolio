@@ -5,7 +5,7 @@ const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-disp
 const body = Public_Sans({ subsets: ["latin"], variable: "--font-body" });
 
 export const metadata = {
-  title: "Omkar Prajapati | Full-stack Developer",
+  title: "Omkar Prajapati |  Full-stack Developer",
   description: "Full-stack developer in Mumbai building logistics, ERP and CRM software with .NET, MERN and Next.js.",
 };
 
@@ -19,4 +19,3 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
-
